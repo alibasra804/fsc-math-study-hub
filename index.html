@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Hub | Class 11 Mathematics</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033}
+header{background:#101d35;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:bold;color:#70e0bd}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{padding:65px 7%;background:linear-gradient(120deg,#122746,#176b69);color:white}
+.hero h1{font-size:38px;margin-bottom:14px}
+.hero p{font-size:16px;line-height:1.7;max-width:650px;color:#d9e9f1}
+.tag{display:inline-block;background:#ffffff20;padding:8px 14px;border-radius:20px;margin-bottom:18px;font-size:13px}
+.container{max-width:1150px;margin:auto;padding:35px 20px}
+.section-title{font-size:26px;margin-bottom:10px}
+.sub{color:#68758a;margin-bottom:24px;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin-top:-25px}
+.stat{background:white;padding:22px;border-radius:14px;box-shadow:0 5px 20px #15294b10;text-align:center}
+.stat strong{font-size:25px;color:#087f70;display:block;margin-bottom:6px}
+.card{background:white;border:1px solid #e6ebf2;border-radius:15px;padding:22px;margin-bottom:18px;box-shadow:0 4px 16px #15294b08}
+.book-layout{display:grid;grid-template-columns:1fr 2fr;gap:22px}
+.book-info{background:#eaf5f2;border-radius:14px;padding:24px}
+.book-info h3{font-size:21px;margin-bottom:12px}
+.book-info p{line-height:1.7;color:#536274;margin-bottom:18px}
+.btn{display:inline-block;border:0;border-radius:8px;padding:11px 16px;background:#087f70;color:white;text-decoration:none;font-weight:bold;cursor:pointer;font-size:14px;margin:4px 3px 4px 0}
+.btn:hover{background:#066356}
+.btn.secondary{background:#e8f2f0;color:#087f70}
+.pdf-frame{width:100%;height:600px;border:1px solid #dce4ed;border-radius:12px;background:#f0f2f5}
+.chapter{border:1px solid #e5eaf1;border-radius:13px;margin:13px 0;background:white;overflow:hidden}
+.chapter-head{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer}
+.chapter-head:hover{background:#f5faf9}
+.chapter-head h3{font-size:17px}
+.chapter-head small{color:#718096;display:block;margin-top:5px}
+.arrow{color:#087f70;font-size:20px}
+.exercises{display:none;padding:5px 20px 20px;border-top:1px solid #edf0f4}
+.exercises.open{display:block}
+.exercise-btn{display:inline-block;background:#edf6f4;color:#087f70;padding:10px 14px;border-radius:8px;text-decoration:none;margin:8px 5px 0 0;font-size:13px;font-weight:bold}
+.exercise-btn:hover{background:#087f70;color:white}
+.solution-view{display:none;margin-top:22px}
+.solution-view iframe{width:100%;height:650px;border:1px solid #dce4ed;border-radius:12px}
+.notice{background:#fff8e8;border-left:4px solid #e7a52c;padding:15px;border-radius:8px;color:#75551d;line-height:1.6;margin:20px 0}
+footer{background:#101d35;color:#cbd5e1;text-align:center;padding:28px;margin-top:40px;line-height:1.8}
+@media(max-width:700px){
+header{padding:18px 5%}
+nav{width:100%}
+nav a{margin:0 8px 0 0}
+.hero{padding:45px 6%}
+.hero h1{font-size:29px}
+.book-layout{grid-template-columns:1fr}
+.pdf-frame{height:450px}
+.solution-view iframe{height:520px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">Study Hub.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#book">Textbook</a>
+  <a href="#chapters">Chapters & Solutions</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <span class="tag">PUNJAB BOARD • SESSION 2026–2027</span>
+ <h1>Class 11 Mathematics</h1>
+ <p>Your complete study space for Punjab Board Mathematics. Read the textbook, explore all 14 chapters and open exercise-wise solutions.</p>
+</section>
+
+<div class="container">
+ <div class="stats">
+  <div class="stat"><strong>14</strong>Chapters</div>
+  <div class="stat"><strong>53</strong>Exercises</div>
+  <div class="stat"><strong>PDF</strong>Textbook</div>
+  <div class="stat"><strong>11th</strong>Class</div>
+ </div>
+</div>
+
+<section class="container" id="book">
+ <h2 class="section-title">Mathematics Textbook</h2>
+ <p class="sub">Punjab Board • English Medium • 2026–2027</p>
+
+ <div class="book-layout">
+  <div class="book-info">
+   <h3>Class 11 Mathematics Book</h3>
+   <p>Read the complete textbook here. You can also open the PDF separately or download it using the PDF viewer controls.</p>
+   <a class="btn" target="_blank" href="https://drive.google.com/file/d/1K0MZOlwUU_xOAzu7rX8oBHVQkmVFxmOF/view">Open Book PDF</a>
+   <a class="btn secondary" target="_blank" href="https://studyplusplus.com/punjab-board/books/11/mathematics">Book Source</a>
+  </div>
+  <div>
+   <iframe class="pdf-frame" src="https://drive.google.com/file/d/1K0MZOlwUU_xOAzu7rX8oBHVQkmVFxmOF/preview" allow="autoplay"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="container" id="chapters">
+ <h2 class="section-title">Chapters & Exercise Solutions</h2>
+ <p class="sub">Select a chapter to see all its exercises. Click an exercise to open its solution page.</p>
+
+ <div id="chapterList"></div>
+
+ <div class="solution-view card" id="solutionView">
+  <h2 id="solutionTitle" class="section-title">Exercise Solution</h2>
+  <p class="sub">The selected exercise is displayed below, if the source website allows embedded viewing.</p>
+  <a id="openSolution" class="btn" target="_blank">Open Solution in New Tab</a>
+  <iframe id="solutionFrame" src="" loading="lazy"></iframe>
+ </div>
+
+ <div class="notice">
+  <strong>Note:</strong> Exercise solutions are opened from the linked Study++ pages. If an embedded page does not load, use the “Open Solution in New Tab” button.
+ </div>
+</section>
+
+<footer>
+ <h3>Study Hub</h3>
+ <p>Class 11 Mathematics • Punjab Board</p>
+ <p>Made for learning and educational practice.</p>
+</footer>
+
+<script>
+const chapters = [
+ ["Complex Numbers",5],
+ ["Functions and Graphs",2],
+ ["Theory of Quadratic Functions",2],
+ ["Matrices and Determinants",3],
+ ["Partial Fractions",2],
+ ["Sequences and Series",11],
+ ["Permutations and Combinations",4],
+ ["Mathematical Inductions and Binomial Theorem",4],
+ ["Division of Polynomials",2],
+ ["Trigonometric Identities",4],
+ ["Trigonometric Functions and their Graphs",3],
+ ["Limit and Continuity",3],
+ ["Differentiation",3],
+ ["Vectors in Space",4]
+];
+
+const list = document.getElementById("chapterList");
+
+chapters.forEach((chapter,index)=>{
+ const chapterNo = index+1;
+ const section = document.createElement("div");
+ section.className = "chapter";
+
+ const head = document.createElement("div");
+ head.className = "chapter-head";
+ head.innerHTML = `
+  <div>
+   <h3>Chapter ${chapterNo}: ${chapter[0]}</h3>
+   <small>${chapter[1]} Exercises</small>
+  </div>
+  <span class="arrow">＋</span>
+ `;
+
+ const exercises = document.createElement("div");
+ exercises.className = "exercises";
+
+ for(let n=1;n<=chapter[1];n++){
+  const exerciseNo = `${chapterNo}-${n}`;
+  const url = `https://studyplusplus.com/punjab-board/11/mathematics/exercise-${exerciseNo.replace(".","-")}`;
+
+  const link = document.createElement("a");
+  link.className = "exercise-btn";
+  link.href = url;
+  link.textContent = `Exercise ${exerciseNo}`;
+  link.addEventListener("click",function(e){
+   e.preventDefault();
+   showSolution(url,`Chapter ${chapterNo} — Exercise ${exerciseNo}`);
+  });
+  exercises.appendChild(link);
+ }
+
+ head.addEventListener("click",()=>{
+  exercises.classList.toggle("open");
+  head.querySelector(".arrow").textContent =
+   exercises.classList.contains("open") ? "−" : "＋";
+ });
+
+ section.appendChild(head);
+ section.appendChild(exercises);
+ list.appendChild(section);
+});
+
+function showSolution(url,title){
+ const view = document.getElementById("solutionView");
+ document.getElementById("solutionTitle").textContent = title;
+ document.getElementById("solutionFrame").src = url;
+ document.getElementById("openSolution").href = url;
+ view.style.display = "block";
+ view.scrollIntoView({behavior:"smooth",block:"start"});
+}
+</script>
+<footer class="site-footer">
+    <p>Created with ❤️ by Ali Basra</p>
+    <p>Study Hub | Educational Project</p>
+</footer>
+
+<style>
+.site-footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+.site-footer p:first-child {
+    font-size: 17px;
+    font-weight: bold;
+}
+.site-footer p:last-child {
+    color: #aebdce;
+    font-size: 13px;
+}
+</style>
+</body>
+</html>
